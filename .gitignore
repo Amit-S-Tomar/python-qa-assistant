@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+*.csv
+.env
+chroma_db/
+*.egg-info/
+.pytest_cache/
+dist/
+.DS_Store
+archive.zip
+data/Answers.csv
+data/Questions.csv
+data/*.csv
